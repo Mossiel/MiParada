@@ -8,6 +8,7 @@ interface Config {
   nodeEnv: string;
   jwtSecret: string;
   databaseUrl?: string | undefined;
+  logLevel: string;
 }
 
 const config: Config = {
@@ -15,6 +16,7 @@ const config: Config = {
   nodeEnv: process.env['NODE_ENV'] || 'development',
   jwtSecret: process.env['JWT_SECRET'] || 'your-super-secret-key-change-in-production',
   databaseUrl: process.env['DATABASE_URL'],
+  logLevel: process.env['LOG_LEVEL'] || 'info',
 };
 
 export { config };
